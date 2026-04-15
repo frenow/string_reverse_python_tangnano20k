@@ -24,7 +24,7 @@ def read_from_fpga():
     return line
 
 
-message = 'Emerson Duarte'
+message = 'Emerson\n'
 
 try:
     print(f'{current_time()} : Reverse system from fpga tangnano 20k')
