@@ -1,0 +1,25 @@
+{
+ "Device" : "GW2AR-18C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/Emerson/Documents/python/fpga/tangnano-reverse-fpga/uart/src/uart_rx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Emerson/Documents/python/fpga/tangnano-reverse-fpga/uart/src/uart_tx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Emerson/Documents/python/fpga/tangnano-reverse-fpga/uart/src/uart_reverse.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/Emerson/Documents/python/fpga/tangnano-reverse-fpga/uart/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}
